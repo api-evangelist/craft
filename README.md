@@ -1,4 +1,4 @@
-# craft
+# Craft
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -68,9 +68,9 @@ Craft (Craft Docs Ltd.) is a consumer and team productivity app that combines no
 
 **Areas:** Company · Consumer · Productivity · Notes · Documents · Note Taking · Task · Collaboration · Writing · Artificial Intelligence · MCP · Extensions
 
-## craft on APIs.io
+## Craft on APIs.io
 
-Everything profiled for craft is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/craft/](https://apis.io/providers/craft/)** — or go straight to one of the APIs or properties below.
+Everything profiled for Craft is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/craft/](https://apis.io/providers/craft/)** — or go straight to one of the APIs or properties below.
 
 ### APIs (2)
 
@@ -95,12 +95,19 @@ Authentication, trust centre, and vulnerability disclosure.
 - [Craft Trust Center](https://apis.io/security/craft/craft-trust-center/)
 - [Craft Vulnerability Disclosure](https://apis.io/security/craft/craft-vulnerability-disclosure/)
 
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Craft Plans Pricing](https://apis.io/plans/craft/craft-plans-pricing/)
+
 ## Where to find this API
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
 - [Website](https://www.craft.do/)
 - [Documentation](https://support.craft.do/)
+- [Getting started](https://www.craft.do/getting-started)
 - [API reference](https://connect.craft.do/api-docs)
 - [Pricing](https://www.craft.do/pricing)
 - [Support](https://support.craft.do/)
@@ -115,18 +122,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 34.6** — thin · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 36.3** — thin · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 71.7 |
 | Contract quality | 0.0 |
 | Contract governance | 18.2 |
-| Operational transparency | 44.7 |
+| Operational transparency | 42.9 |
 | Developer ergonomics | 40.5 |
-| Access clarity | 47.4 |
+| Access clarity | 57.4 |
 
-**Agent readiness 3.5** — human-only
+**Agent readiness 4.1** — human-only
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -149,6 +156,13 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | yes |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 27.3** — Horizontal (data, software, accessibility, platform)
 
@@ -158,7 +172,7 @@ The rubric is published at [github.com/api-evangelist/kin-score](https://github.
 
 API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
 
-The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for craft: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Craft: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
 
 ## Open an issue
 
