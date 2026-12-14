@@ -72,10 +72,11 @@ Craft (Craft Docs Ltd.) is a consumer and team productivity app that combines no
 
 Everything profiled for Craft is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/craft/](https://apis.io/providers/craft/)** — or go straight to one of the APIs or properties below.
 
-### APIs (2)
+### APIs (3)
 
 - [Craft Connect API](https://apis.io/apis/craft/craft-connect-api/) — Craft Connect exposes a user's Craft Space, Daily Notes, tasks, and selected documents over REST as part of the Imagine platform, so tools like Apple…
 - [Craft eXtension API](https://apis.io/apis/craft/craft-extension-api/) — The Craft eXtension API is an official TypeScript/JavaScript SDK (@craftdocs/craft-extension-api) for building extensions that run inside the Craft app to…
+- [Craft API](https://apis.io/apis/craft/craft-api/) — Craft API as documented publicly. Contract generated from the documentation by API Evangelist (2026-12-13); not the provider's own document.
 
 ### Published properties
 
@@ -86,6 +87,27 @@ Each property below is a page on APIs.io carrying the machine-readable artifact 
 Model Context Protocol servers that expose the API to agents.
 
 - [craft](https://apis.io/servers/craft/craft/)
+
+#### JSON Schema (4)
+
+The data models the API reads and writes.
+
+- [GetCollectionsResponse](https://apis.io/schemas/craft/craft-get-collections-response/)
+- [PostDocumentsRequest](https://apis.io/schemas/craft/craft-post-documents-request/)
+- [PostFoldersRequest](https://apis.io/schemas/craft/craft-post-folders-request/)
+- [PutDocumentsMoveRequest](https://apis.io/schemas/craft/craft-put-documents-move-request/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Craft Context](https://apis.io/jsonld/craft/craft-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Craft API Rules](https://apis.io/rules/craft/craft-rules/)
 
 #### Security (3)
 
